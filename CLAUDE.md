@@ -7,7 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 Gregory Taylor Backend - A Next.js 15 application serving as the backend/admin dashboard for a photography e-commerce site. It provides:
 - REST API endpoints for a separate frontend application
 - Admin dashboard for managing photos, categories, sizes, frames, formats, prices, and orders
-- Stripe integration for checkout and webhooks
+- Stripe webhooks (checkout itself runs in the storefront; `/api/checkout` here is retired and returns 410)
 - Cloudinary integration for image storage
 - Better Auth for admin authentication (self-hosted)
 
@@ -30,7 +30,7 @@ npm run lint     # Run ESLint
 ## Architecture
 
 ### API Routes (app/api/)
-- **Public endpoints**: `/api/photos`, `/api/categories`, `/api/sizes`, `/api/frames`, `/api/formats`, `/api/checkout`, `/api/gallery/[slug]`, `/api/photos/by-name/[slug]`
+- **Public endpoints**: `/api/photos`, `/api/categories`, `/api/sizes`, `/api/frames`, `/api/formats`, `/api/gallery/[slug]`, `/api/photos/by-name/[slug]`
 - **Protected endpoints**: POST/PUT/DELETE operations require a Better Auth session cookie, or `Authorization: Bearer <ADMIN_API_KEY>` (server-only) header
 - All routes use `export const runtime = "nodejs"` for MongoDB compatibility
 
