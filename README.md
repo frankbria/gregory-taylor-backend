@@ -110,7 +110,7 @@ Copy `.env.example` to `.env` and configure:
 | `/api/sizes` | List all sizes |
 | `/api/frames` | List all frames |
 | `/api/formats` | List all formats |
-| `/api/checkout` | Create Stripe checkout session |
+| `/api/checkout` | Retired (410). Checkout runs in the storefront |
 
 ### Protected Endpoints
 
