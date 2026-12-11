@@ -17,7 +17,7 @@
     "better-auth": "^1.4.3",
     "cloudinary": "^2.6.0",
     "cors": "^2.8.5",
-    "mongoose": "^8.13.1",
+    "mongoose": "^9.13.4",
     "next": "^15.5.29",
     "react": "^19.0.1",
     "react-dom": "^19.0.1",
