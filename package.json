@@ -8,16 +8,16 @@
     "lint": "eslint . --ext .js,.jsx,.ts,.tsx --max-warnings 0",
     "lint:fix": "eslint . --ext .js,.jsx,.ts,.tsx --fix",
     "dev": "next dev -p 4010",
-    "test": "jest",
-    "test:watch": "jest --watch",
-    "test:coverage": "jest --coverage"
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "test:watch": "node --experimental-vm-modules node_modules/jest/bin/jest.js --watch",
+    "test:coverage": "node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage"
   },
   "dependencies": {
     "axios": "^1.20.0",
     "better-auth": "^1.4.3",
     "cloudinary": "^2.6.0",
     "cors": "^2.8.5",
-    "mongoose": "^8.13.1",
+    "mongoose": "^9.13.4",
     "next": "^15.5.29",
     "react": "^19.0.1",
     "react-dom": "^19.0.1",
